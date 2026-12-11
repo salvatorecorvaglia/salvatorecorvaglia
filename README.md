@@ -21,7 +21,7 @@ Technical Lead at [Parsec 3.26](https://www.parsec326.it/)
 - 📟 [Registro](https://github.com/salvatorecorvaglia/registro) - A terminal-first database workspace for modern engineers
 - 🔔 [Sentinella](https://github.com/salvatorecorvaglia/sentinella) - System monitoring with terminal and web dashboards
 - 🚚 [Corriere](https://github.com/salvatorecorvaglia/corriere) - Fast, flexible, zero-dependency modern HTTP client for JS/TS
-- 🔒 [Custode](https://github.com/salvatorecorvaglia/custode) - A secure, zero-dependency CLI password manager in pure Bash
+- 🔐 [Custode](https://github.com/salvatorecorvaglia/custode) - A secure, zero-dependency CLI password manager in pure Bash
 ---
 
 <p><strong><font size="5">Support My Work ☕</font></strong></p>
