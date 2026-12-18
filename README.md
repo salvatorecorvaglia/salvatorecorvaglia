@@ -17,6 +17,7 @@ Technical Lead at [Parsec 3.26](https://www.parsec326.it/)
 
 <p><strong><font size="5">Others 👍</font></strong></p>
 
+- 🧭 [Bussola](https://github.com/salvatorecorvaglia/bussola) - Self-hosted block explorer for Algorand
 - 🔭 [Orizzonte](https://github.com/salvatorecorvaglia/orizzonte) - Universal Visual Package Manager for Visual Studio Code
 - 📟 [Registro](https://github.com/salvatorecorvaglia/registro) - A terminal-first database workspace for modern engineers
 - 🔔 [Sentinella](https://github.com/salvatorecorvaglia/sentinella) - System monitoring with terminal and web dashboards
