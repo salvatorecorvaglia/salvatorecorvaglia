@@ -1,6 +1,6 @@
 <p><strong><font size="5">Hello there, I'm Salvatore Corvaglia 👋</font></strong></p>
 
-**Technical Lead** | **Team Leader** | **Software Engineer** | **Blockchain & Crypto Enthusiast**
+**Technical Lead** | **Team Lead** | **Software Engineer** | **Blockchain & Crypto Enthusiast**
 
 Technical Lead at [Parsec 3.26](https://www.parsec326.it/)
 
